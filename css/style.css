@@ -1,0 +1,41 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+h2 {
+    color: hsla(0, 0%, 0%, 0.541);
+}
+.child {
+    border: 1px solid black;
+    width: auto;
+    box-shadow: 5px 5px 5px black;
+    padding: 35px;
+    text-align: center;
+    border-radius: 15px;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+input {
+    padding: 10px;
+    margin-right: 2px;
+    font-weight: bold;
+    border-radius: 5px;
+    font-weight: bold;
+}
+button {
+    padding: 10px 25px;
+    margin-left: 2px;
+    background-color: rgba(42, 123, 155, 1);
+    color: rgba(237, 221, 83, 1);
+    border-radius: 5px;
+    font-weight: bold;
+}
+label {
+    color: rgba(237, 221, 83, 1);
+}
